@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://top-moscow-detailing.github.io/okleyka-avto-blog/sitemap.xml
